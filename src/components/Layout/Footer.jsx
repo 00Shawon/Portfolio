@@ -14,7 +14,9 @@ const Footer = () => {
         <p>&copy; {new Date().getFullYear()} Mehedi Hassan Shawon. Built with React & Tailwind.</p>
         <div className="flex gap-6">
           <motion.a 
-            href="#" 
+            href="https://github.com/00Shawon"
+            target="_blank"
+            rel="noopener noreferrer" 
             whileHover={{ scale: 1.2, rotate: 5, color: "#fff" }}
             whileTap={{ scale: 0.9 }}
             className="hover:text-white transition-colors"
@@ -22,7 +24,9 @@ const Footer = () => {
             <Github size={20} />
           </motion.a>
           <motion.a 
-            href="#" 
+            href="https://www.linkedin.com/in/mehedi-hassan-shawon"
+            target="_blank"
+            rel="noopener noreferrer" 
             whileHover={{ scale: 1.2, rotate: -5, color: "#fff" }}
             whileTap={{ scale: 0.9 }}
             className="hover:text-white transition-colors"

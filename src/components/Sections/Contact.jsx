@@ -32,7 +32,7 @@ const Contact = () => {
             If you have a position that requires technical skill and clear communication, let's talk.
           </p>
           
-          <div className="flex flex-col sm:flex-row justify-center gap-4">
+          <div className="flex flex-col sm:flex-row justify-center gap-4 mb-12">
             <motion.a 
               href="mailto:mehedishawon121@gmail.com" 
               whileHover={{ scale: 1.05 }}
@@ -43,7 +43,9 @@ const Contact = () => {
               Send me an Email
             </motion.a>
             <motion.a 
-              href="#" 
+              href="https://drive.google.com/file/d/1SM_PEvH9V0B7TlEmM5m1OnimzTSMGMMv/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer" 
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="px-8 py-4 bg-slate-800 rounded-lg font-bold hover:bg-slate-700 transition-all border border-slate-700 flex items-center justify-center gap-2 group"
@@ -51,6 +53,17 @@ const Contact = () => {
               <Download className="w-5 h-5 group-hover:-translate-y-0.5 transition-transform" />
               Download Resume
             </motion.a>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+            <div className="bg-slate-800/50 p-6 rounded-2xl border border-slate-700">
+              <h3 className="text-slate-400 text-sm font-bold uppercase tracking-wider mb-2">Phone</h3>
+              <p className="text-xl font-semibold">+880 1234 567 890</p>
+            </div>
+            <div className="bg-slate-800/50 p-6 rounded-2xl border border-slate-700">
+              <h3 className="text-slate-400 text-sm font-bold uppercase tracking-wider mb-2">WhatsApp</h3>
+              <p className="text-xl font-semibold">+880 1234 567 890</p>
+            </div>
           </div>
         </motion.div>
       </div>

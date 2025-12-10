@@ -41,8 +41,13 @@ const Hero = () => {
                 View Production Apps
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </a>
-              <a href="mailto:mehedishawon121@gmail.com" className="px-8 py-4 border border-slate-300 bg-white text-slate-700 rounded-lg font-semibold hover:border-slate-900 hover:text-slate-900 transition-all text-center">
-                Contact Me
+              <a 
+                href="https://drive.google.com/file/d/1SM_PEvH9V0B7TlEmM5m1OnimzTSMGMMv/view?usp=sharing" 
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-8 py-4 border border-slate-300 bg-white text-slate-700 rounded-lg font-semibold hover:border-slate-900 hover:text-slate-900 transition-all text-center flex items-center justify-center gap-2"
+              >
+                Download Resume
               </a>
             </div>
 
@@ -52,12 +57,12 @@ const Hero = () => {
                 Khulna, BD
               </div>
               <div className="w-px h-4 bg-slate-300"></div>
-              <a href="#" className="hover:text-brand-600 transition flex items-center gap-2">
+              <a href="https://github.com/00Shawon" target="_blank" rel="noopener noreferrer" className="hover:text-brand-600 transition flex items-center gap-2">
                 <Github className="w-5 h-5" />
                 GitHub
               </a>
               <div className="w-px h-4 bg-slate-300"></div>
-              <a href="#" className="hover:text-brand-600 transition flex items-center gap-2">
+              <a href="https://www.linkedin.com/in/mehedi-hassan-shawon" target="_blank" rel="noopener noreferrer" className="hover:text-brand-600 transition flex items-center gap-2">
                 <Linkedin className="w-5 h-5" />
                 LinkedIn
               </a>

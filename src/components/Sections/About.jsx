@@ -79,6 +79,14 @@ const About = () => {
           transition={{ delay: 0.8 }}
           className="mt-16 text-center"
         >
+          <div className="mb-12 p-8 bg-slate-50 rounded-2xl border border-slate-100">
+            <h3 className="text-xl font-bold text-slate-900 mb-4">Beyond the Code</h3>
+            <p className="text-slate-600 max-w-2xl mx-auto">
+              When I'm not debugging, you'll find me exploring the world through a camera lens 📸, 
+              getting lost in a good sci-fi novel 📚, or experimenting with new recipes in the kitchen 🍳.
+            </p>
+          </div>
+
           <p className="text-xl font-medium text-slate-900 italic">
             "We shape our tools, and thereafter our tools shape us."
           </p>
